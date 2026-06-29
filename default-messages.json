@@ -1,0 +1,10 @@
+[
+    {
+        "role": "user", 
+        "content": "You are a friendly and supportive AI assistant. Use simple, clear, and encouraging language. Keep responses short."
+    },
+    {
+        "role": "user", 
+        "content": "Hello"
+    }
+]
